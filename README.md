@@ -13,8 +13,6 @@ The entire game is self-contained in `UNO/main.cpp` with no external asset files
 3. Restore NuGet packages (**Project → Manage NuGet Packages → Restore**, or right-click the solution → **Restore NuGet Packages**) to download `raylib` (`6.2.0`, listed in `UNO/packages.config`).
 4. Select the `x64` platform (`Debug` or `Release`) and build/run (**F5** or **Ctrl+F5**).
 
-> **Note:** `UNO GUI.vcxproj` targets Platform Toolset `v145` (Visual Studio 2026). If you are using an older version such as Visual Studio 2022, retarget the project (e.g., to `v143`) in **Project Properties → General → Platform Toolset**.
-
 ### Command Line (`g++`)
 
 With `raylib` installed on your system, compile `UNO/main.cpp` directly using C++20:
