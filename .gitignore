@@ -1,0 +1,25 @@
+# Visual Studio cache and user files
+.vs/
+*.vcxproj.user
+
+# NuGet packages
+packages/
+
+# Build output directories (root and nested)
+**/x64/
+**/x86/
+**/Debug/
+**/Release/
+
+# Build outputs and intermediates
+*.exe
+*.pdb
+*.obj
+*.ilk
+*.idb
+*.tlog
+*.log
+*.lastbuildstate
+*.recipe
+*.dt.d.json
+*.dt.module.json*

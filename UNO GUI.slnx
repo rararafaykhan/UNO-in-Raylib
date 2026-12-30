@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="UNO GUI/UNO GUI.vcxproj" Id="44592671-e799-4020-b8fb-93bc56983738" />
+</Solution>
